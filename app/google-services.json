@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557338432323",
+    "project_id": "the-balance-bite",
+    "storage_bucket": "the-balance-bite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557338432323:android:4e891072795820652e95f6",
+        "android_client_info": {
+          "package_name": "com.tvg.thebalancebite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2dihgyM2qvN-X_Gpo7Wy2Dt3U0CtZ7fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary — Balance / Trust -->
+    <color name="primary">#2D6A4F</color>
+    <color name="primary_variant">#1B4332</color>
+    <color name="primary_light">#95D5B2</color>
+
+    <!-- Accent — Appetite / Energy / CTA -->
+    <color name="accent">#FF6B5B</color>
+    <color name="accent_variant">#E8734A</color>
+
+    <!-- Support — Progress / Highlights -->
+    <color name="highlight">#F4A825</color>
+
+    <!-- Neutrals -->
+    <color name="background">#FDF8F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#2B2B2B</color>
+    <color name="text_secondary">#6B6B6B</color>
+    <color name="divider">#E8E1D8</color>
+
+    <!-- Semantic -->
+    <color name="error">#D64545</color>
+    <color name="success">#2D6A4F</color>
+    <color name="warning">#F4A825</color>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">The Balance Bite</string>
+    <string name="extracted_start_your_life_with">Start your life with Balance Bite!</string>
+    <string name="extracted_your_goals_diet">Your Goals &amp; Diet</string>
+    <string name="extracted_fitness_goal">Fitness Goal</string>
+    <string name="extracted_dietary_preference">Dietary Preference</string>
+    <string name="extracted_welcome_to_the_balan">Welcome to\nThe Balance Bite!</string>
+    <string name="extracted_let_s_set_up_your_pr">Let\'s set up your profile to build your perfect meal plan.</string>
+    <string name="extracted_2000">2000</string>
+    <string name="extracted_do_you_have_any_alle">Do you have any allergens?</string>
+    <string name="extracted_peanuts">Peanuts</string>
+    <string name="extracted_dairy">Dairy</string>
+    <string name="extracted_gluten">Gluten</string>
+    <string name="extracted_complete_setup">Complete Setup</string>
+    <string name="extracted_profile">Profile</string>
+    <string name="extracted_log_out">Log Out</string>
+    <string name="extracted_subscription_details">Subscription Details</string>
+    <string name="extracted_loading">Loading...</string>
+    <string name="extracted_your_body_metrics">Your Body Metrics</string>
+    <string name="extracted_activity_level">Activity Level</string>
+    <string name="extracted_delivery_address">Delivery Address</string>
+    <string name="extracted_order_summary">Order Summary</string>
+    <string name="extracted_loading_order_detail">Loading order details...</string>
+    <string name="extracted_0_00">$0.00</string>
+    <string name="extracted_proceed_to_payment">Proceed to Payment</string>
+    <string name="extracted_browse_meals">Browse Meals</string>
+    <string name="extracted_all">All</string>
+    <string name="extracted_500_kcal">&lt; 500 kcal</string>
+    <string name="extracted_vegan">Vegan</string>
+    <string name="extracted_high_protein">High Protein</string>
+    <string name="extracted_hello">Hello!</string>
+    <string name="extracted_action_required">Action Required</string>
+    <string name="extracted_your_subscription_ha">Your subscription has been paused due to an allergen conflict.</string>
+    <string name="extracted_daily_calorie_target">Daily Calorie Target</string>
+    <string name="extracted_kcal">--- kcal</string>
+    <string name="extracted_no_active_subscripti">No active subscription</string>
+    <string name="extracted_this_week_s_meals">This Week\'s Meals</string>
+    <string name="extracted_build_my_meal_plan">Build My Meal Plan</string>
+    <string name="extracted_welcome_to_the_balan_1">Welcome to\nThe Balance Bite</string>
+    <string name="extracted_let_s_get_to_know_yo">Let\'s get to know you better to craft your perfect meal plan.</string>
+    <string name="extracted_biological_sex_for_c">Biological Sex (for calorie calculation)</string>
+    <string name="extracted_safety_first">Safety First</string>
+    <string name="extracted_please_select_any_al">Please select any allergies or intolerances. We will strictly exclude meals containing these ingredients.</string>
+    <string name="extracted_breakfast">BREAKFAST</string>
+    <string name="extracted_oatmeal_with_berries">Oatmeal with Berries</string>
+    <string name="extracted_350_kcal_15g_p_50g_c">350 kcal • 15g P • 50g C • 10g F</string>
+    <string name="extracted_progress_insights">Progress &amp; Insights</string>
+    <string name="extracted_7_day_streak">7 Day Streak!</string>
+    <string name="extracted_you_ve_met_your_calo">You\'ve met your calorie targets</string>
+    <string name="extracted_30_day_calorie_histo">30-Day Calorie History</string>
+
+    <string name="extracted_welcome_to_nthe_bala_1">Welcome to\nThe Balance Bite!</string>
+    <string name="extracted_lt_500_kcal">&lt; 500 kcal</string>
+    <string name="extracted_welcome_to_nthe_bala">Welcome to\nThe Balance Bite</string>
+    <string name="extracted_your_goals_amp_diet">Your Goals &amp; Diet</string>
+    <string name="extracted_progress_amp_insight">Progress &amp; Insights</string>
+
+</resources>

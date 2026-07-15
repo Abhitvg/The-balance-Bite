@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() { return request.auth != null; }
+    function isOwner(userId) { return isAuthenticated() && request.auth.uid == userId; }
+
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+    match /subscriptions/{subscriptionId} {
+      allow read: if isOwner(resource.data.userId);
+      // Deny client setting safetyViolation or pauseReason
+      allow create: if isOwner(request.resource.data.userId) &&
+                       !("safetyViolation" in request.resource.data) &&
+                       !("pauseReason" in request.resource.data);
+      allow update: if isOwner(resource.data.userId) &&
+                       !request.resource.data.diff(resource.data).affectedKeys().hasAny(['safetyViolation', 'pauseReason']);
+      allow delete: if false; 
+    }
+    match /orders/{orderId} {
+      allow read: if isOwner(resource.data.userId);
+      // Client cannot fake payment status or override safety violations
+      allow create: if isOwner(request.resource.data.userId) &&
+                       !("paymentStatus" in request.resource.data) &&
+                       !("safetyViolation" in request.resource.data);
+      allow update: if isOwner(resource.data.userId) &&
+                       !request.resource.data.diff(resource.data).affectedKeys().hasAny(['paymentStatus', 'status', 'safetyViolation', 'cancelReason']);
+      allow delete: if false;
+    }
+    match /addresses/{addressId} {
+      allow read, update, delete: if isOwner(resource.data.userId);
+      allow create: if isOwner(request.resource.data.userId);
+    }
+    match /progress_logs/{logId} {
+      allow read, update: if isOwner(resource.data.userId);
+      allow create: if isOwner(request.resource.data.userId);
+    }
+    match /meals/{mealId} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+  }
+}
